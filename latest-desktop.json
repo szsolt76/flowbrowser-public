@@ -1,14 +1,14 @@
 {
   "app": "FlowBrowser",
   "platform": "desktop",
-  "version": "4.0-beta5.134",
+  "version": "4.0-beta5.135",
   "prerelease": true,
   "published": "2026-12-18",
-  "page": "https://github.com/szsolt76/flowbrowser-public/releases/tag/desktop-v4.0-beta5.134",
+  "page": "https://github.com/szsolt76/flowbrowser-public/releases/tag/desktop-v4.0-beta5.135",
   "downloads": {
-    "windows": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.134/FlowBrowser-Setup-4.0-beta5.134.exe",
-    "windows-portable": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.134/FlowBrowser-4.0-beta5.134-windows-portable.zip",
-    "linux": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.134/flowbrowser_4.0-beta5.134_amd64.deb",
-    "linux-tar": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.134/FlowBrowser-4.0-beta5.134-linux-x86_64.tar.xz"
+    "windows": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.135/FlowBrowser-Setup-4.0-beta5.135.exe",
+    "windows-portable": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.135/FlowBrowser-4.0-beta5.135-windows-portable.zip",
+    "linux": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.135/flowbrowser_4.0-beta5.135_amd64.deb",
+    "linux-tar": "https://github.com/szsolt76/flowbrowser-public/releases/download/desktop-v4.0-beta5.135/FlowBrowser-4.0-beta5.135-linux-x86_64.tar.xz"
   }
 }
