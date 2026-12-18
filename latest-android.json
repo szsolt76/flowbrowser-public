@@ -1,0 +1,11 @@
+{
+  "app": "FlowBrowser",
+  "platform": "android",
+  "version": "4.0-beta5.158",
+  "prerelease": true,
+  "published": "2026-12-18",
+  "page": "https://github.com/szsolt76/flowbrowser-public/releases/tag/android-v4.0-beta5.158",
+  "downloads": {
+    "android": "https://github.com/szsolt76/flowbrowser-public/releases/download/android-v4.0-beta5.158/flowbrowser-4.0-beta5.158-arm64.apk"
+  }
+}
