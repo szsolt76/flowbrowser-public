@@ -3,11 +3,13 @@
 A FlowBrowser két változata (Android és asztali: Windows, Debian/Ubuntu) a 3.0 óta közös verziószámot
 használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161`, `desktop-v4.0.138`).
 
+## 4.0.139 (asztali) – 2026-12-18
+- Kitűzött oldalak: újraindítás után is megmaradnak a helyükön, és megvárják a munkamenet visszaállítását
+  (eddig a jelölésük elveszhetett, és megduplázódhattak).
+
 ## 4.0.138 (asztali) – 2026-12-18
 - Frissítéskeresés javítva: az asztali változat eddig mindig azt írta, hogy „Nem sikerült elérni a
   kiadásokat”, ezért nem jelezte az új verziót. Mostantól megbízhatóan megtalálja.
-- Kitűzött oldalak: újraindítás után is megmaradnak a helyükön, és megvárják a munkamenet visszaállítását
-  (eddig a jelölésük elveszhetett).
 
 ## 4.0 – 2026-12-18 (Android 4.0.161, asztali 4.0.137)
 Az első 4.0-s végleges kiadás – a 4.0-alpha1 … 4.0-beta5 előzetes kiadások minden újdonságával (lásd lent).
