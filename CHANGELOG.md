@@ -5,6 +5,24 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 A 4.2-beta2 utáni kiadásoktól a buildszám is közös: ugyanarról a változatról készült asztali és androidos
 kiadás azonos számot kap.
 
+## 4.2 – 2026-12-21
+Végleges kiadás, a 4.2-alpha1 … 4.2-beta6 előzetes kiadások minden újdonságával (részletek lent).
+- Asztali (Windows): megújult telepítő a FlowBrowser mostani kinézetében, választható asztali és inkognitó
+  parancsikonnal.
+- Asztali: saját bejelentkezés a szinkronizáláshoz a Firefox felülete helyett.
+- A webhely tanúsítványa saját ablakban, asztalin és Androidon is (a címsor lakat ikonjára kattintva).
+- Tanúsítványhiba után „Megnyitás mégis”, asztalin és Androidon is, a szigorú HTTPS-t (HSTS) kérő
+  oldalaknál is.
+- Beépített VPN: Browsec, asztalon és Androidon is, fiók nélkül. Androidon a címsor VPN ikonja egy
+  koppintással kapcsolódik/bont. (A korábbi előzetes kiadásokban próbált VPN Meetet rejtett követő kódja
+  miatt automatikusan eltávolítjuk.)
+- Asztali: a felső sáv FlowBrowser ikonja egy menüt nyit (beállítások, könyvjelzők, jelszavak, letöltések,
+  mentett lapcsoportok, fiók); a letöltés gomb letöltés közben magától megjelenik; a Ctrl+F keresősáv
+  bezárva teljesen eltűnik.
+- Asztali Beállítások: a „Kép a képben gomb a videókon” az Eszköztár és könyvjelzők alá került, a
+  letöltéskezelő gombja lekerült, az Egyéb rész neve Frissítés lett.
+- Az asztali és az androidos kiadás buildszáma mostantól közös.
+
 ## 4.2-beta6 – (előzetes kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
 - Asztali: a Ctrl+F keresősáv bezárva teljesen eltűnik.
