@@ -6,6 +6,10 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 ## 4.2-beta1 – (előzetes kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
 - VPN: a 1VPN helyett a VPN Meet (ingyenes, fiók nélkül), asztalon és Androidon is.
+- Asztali: a felső sáv FlowBrowser ikonja egy menüt nyit: FlowBrowser beállítások, Könyvjelzők, Jelszavak,
+  Letöltések, Mentett lapcsoportok (almenüben a csoportokkal) és Fiók és szinkron. Ezek gombjai lekerültek
+  a felső sávból (a Gombok átrendezésével visszatehetők).
+- Asztali: megszűnt a „Kép a képben” gomb a felső sávban; videóknál a címsorban úgyis megjelenik.
 
 ## 4.2-alpha2 – (előzetes, teszt kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
