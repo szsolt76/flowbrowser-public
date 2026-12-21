@@ -5,6 +5,12 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 A 4.2-beta2 utáni kiadásoktól a buildszám is közös: ugyanarról a változatról készült asztali és androidos
 kiadás azonos számot kap.
 
+## 4.2-beta3 – (előzetes kiadás)
+Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
+- Android: Proton VPN javítások. Az ablaka rendes lapon nyílik meg (a párbeszédablakban üres maradt), első
+  bekapcsoláskor magától megnyílik, és az engedély megadása után a bővítmény újraindul.
+- Az asztali és az androidos kiadás buildszáma mostantól közös.
+
 ## 4.2-beta2 – (előzetes kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
 - Biztonság: a VPN Meet bővítményt eltávolítjuk (rejtett követő kódot tartalmazott). A VPN mostantól a
