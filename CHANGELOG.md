@@ -8,6 +8,16 @@ Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen l
 - Asztali (Windows): megújult telepítő a FlowBrowser mostani kinézetében (zöld földgömb ikon, menta
   színek, „FlowBrowser” felirat, éles kép nagy felbontású kijelzőn). Választható asztali és inkognitó
   parancsikon; ha a FlowBrowser fut, a telepítő és az eltávolító megvárja a bezárását.
+- Asztali: saját bejelentkezés a szinkronizáláshoz (Fiók és szinkron oldal) a Firefox felülete helyett:
+  e-mail és jelszó, az e-mailben kapott megerősítő kód, kétlépcsős azonosítás (hitelesítő alkalmazás vagy
+  tartalék kód) és feloldókód is itt adható meg. Bejelentkezve: szinkronizálás most, mit szinkronizáljon,
+  eszköznév, kijelentkezés. A Firefox fiókmenüje, a Beállítások › Fiók és szinkron, a profilmenü és a
+  „Lapok más eszközökről” oldal is ide vezet. Jelszó nélküli (Google/Apple) fiókhoz megmaradt a
+  bejelentkezés a Mozilla oldalán.
+- Tanúsítványhiba után „Megnyitás mégis”, asztalin és Androidon is: ha a FlowBrowser egy oldal
+  tanúsítványát nem fogadja el, a figyelmeztetés alján egy kattintással mégis megnyitható. Működik a
+  szigorú HTTPS-t (HSTS) kérő oldalaknál is, amelyeket eddig semmiképp sem lehetett megnyitni.
+  Kivétel: a rögzített tanúsítványú oldalak (pl. Google, Mozilla) és a nem áthidalható hibák.
 
 ## 4.0.139 (asztali) – 2026-12-18
 - Kitűzött oldalak: újraindítás után is megmaradnak a helyükön, és megvárják a munkamenet visszaállítását
