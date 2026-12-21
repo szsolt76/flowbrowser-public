@@ -5,6 +5,8 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 
 ## 4.2-beta1 – (előzetes kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
+- Biztonság: a VPN Meet bővítményt eltávolítjuk (rejtett követő kódot tartalmazott). A VPN mostantól a
+  Proton VPN (ingyenes, korlátlan, ingyenes Proton-fiókkal), asztalon és Androidon is.
 - VPN: a 1VPN helyett a VPN Meet (ingyenes, fiók nélkül), asztalon és Androidon is.
 - Android: javítva, hogy a VPN Meet nem kapcsolt be, és a Beállításokból nem nyílt meg a VPN ablaka.
 - Asztali: a felső sáv FlowBrowser ikonja egy menüt nyit: FlowBrowser beállítások, Könyvjelzők, Jelszavak,
