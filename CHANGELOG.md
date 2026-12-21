@@ -2,6 +2,8 @@
 
 A FlowBrowser két változata (Android és asztali: Windows, Debian/Ubuntu) a 3.0 óta közös verziószámot
 használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161`, `desktop-v4.0.138`).
+A 4.2-beta2 utáni kiadásoktól a buildszám is közös: ugyanarról a változatról készült asztali és androidos
+kiadás azonos számot kap.
 
 ## 4.2-beta2 – (előzetes kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
