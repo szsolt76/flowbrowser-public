@@ -7,10 +7,10 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
 - Asztali: a címsorban újra a lakat látszik (a Firefox 162 pajzs ikonja helyett), és erre kattintva nyílik
   a FlowBrowser tanúsítványablaka.
+- VPN: próbaképp újra a 1VPN (fiók nélkül) a Windscribe helyett, asztalon és Androidon is.
 
 ## 4.2-alpha1 – (előzetes, teszt kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
-- VPN: próbaképp újra a 1VPN (fiók nélkül) a Windscribe helyett, asztalon és Androidon is.
 - Asztali (Windows): megújult telepítő a FlowBrowser mostani kinézetében (zöld földgömb ikon, menta
   színek, „FlowBrowser” felirat, éles kép nagy felbontású kijelzőn). Választható asztali és inkognitó
   parancsikon; ha a FlowBrowser fut, a telepítő és az eltávolító megvárja a bezárását.
