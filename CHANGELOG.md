@@ -3,6 +3,12 @@
 A FlowBrowser két változata (Android és asztali: Windows, Debian/Ubuntu) a 3.0 óta közös verziószámot
 használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161`, `desktop-v4.0.138`).
 
+## 4.2-alpha1 – (előzetes, teszt kiadás)
+Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
+- Asztali (Windows): megújult telepítő a FlowBrowser mostani kinézetében (zöld földgömb ikon, menta
+  színek, „FlowBrowser” felirat, éles kép nagy felbontású kijelzőn). Választható asztali és inkognitó
+  parancsikon; ha a FlowBrowser fut, a telepítő és az eltávolító megvárja a bezárását.
+
 ## 4.0.139 (asztali) – 2026-12-18
 - Kitűzött oldalak: újraindítás után is megmaradnak a helyükön, és megvárják a munkamenet visszaállítását
   (eddig a jelölésük elveszhetett, és megduplázódhattak).
