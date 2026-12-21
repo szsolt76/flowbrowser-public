@@ -21,6 +21,8 @@ Végleges kiadás, a 4.2-alpha1 … 4.2-beta6 előzetes kiadások minden újdons
   bezárva teljesen eltűnik.
 - Asztali Beállítások: a „Kép a képben gomb a videókon” az Eszköztár és könyvjelzők alá került, a
   letöltéskezelő gombja lekerült, az Egyéb rész neve Frissítés lett.
+- Android Beállítások: az Egyéb rész neve Frissítés lett; a „Minden lap bezárása kilépéskor” és a „Fülek
+  betöltése induláskor” a Lapok és lapváltó alá került.
 - Az asztali és az androidos kiadás buildszáma mostantól közös.
 
 ## 4.2-beta6 – (előzetes kiadás)
