@@ -1,11 +1,11 @@
 {
   "app": "FlowBrowser",
   "platform": "android",
-  "version": "4.0.161",
+  "version": "4.2.179",
   "prerelease": false,
-  "published": "2026-12-18",
-  "page": "https://github.com/szsolt76/flowbrowser-public/releases/tag/android-v4.0.161",
+  "published": "2026-12-21",
+  "page": "https://github.com/szsolt76/flowbrowser-public/releases/tag/android-v4.2.179",
   "downloads": {
-    "android": "https://github.com/szsolt76/flowbrowser-public/releases/download/android-v4.0.161/flowbrowser-4.0.161-arm64.apk"
+    "android": "https://github.com/szsolt76/flowbrowser-public/releases/download/android-v4.2.179/flowbrowser-4.2.179-arm64.apk"
   }
 }
