@@ -5,6 +5,11 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 A 4.2-beta2 utáni kiadásoktól a buildszám is közös: ugyanarról a változatról készült asztali és androidos
 kiadás azonos számot kap.
 
+## 4.2-beta6 – (előzetes kiadás)
+Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
+- Asztali: a Ctrl+F keresősáv bezárva teljesen eltűnik.
+- Asztali: letöltés közben a letöltés gomb megjelenik a sávon, és a letöltés vége után 5 másodperccel eltűnik.
+
 ## 4.2-beta5 – (előzetes kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
 - Android: a címsor VPN ikonja egy koppintással kapcsolódik/bont. Ha első alkalommal 4 másodpercen belül
