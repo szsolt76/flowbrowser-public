@@ -3,6 +3,11 @@
 A FlowBrowser két változata (Android és asztali: Windows, Debian/Ubuntu) a 3.0 óta közös verziószámot
 használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161`, `desktop-v4.0.138`).
 
+## 4.2-alpha2 – (előzetes, teszt kiadás)
+Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
+- Asztali: a címsorban újra a lakat látszik (a Firefox 162 pajzs ikonja helyett), és erre kattintva nyílik
+  a FlowBrowser tanúsítványablaka.
+
 ## 4.2-alpha1 – (előzetes, teszt kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
 - VPN: próbaképp újra a 1VPN (fiók nélkül) a Windscribe helyett, asztalon és Androidon is.
