@@ -5,6 +5,11 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 A 4.2-beta2 utáni kiadásoktól a buildszám is közös: ugyanarról a változatról készült asztali és androidos
 kiadás azonos számot kap.
 
+## 4.2-beta5 – (előzetes kiadás)
+Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
+- Android: a címsor VPN ikonja egy koppintással kapcsolódik/bont. Ha első alkalommal 4 másodpercen belül
+  nem kapcsolódik, megnyílik a Browsec ablaka; az ikon csak akkor világít, ha a VPN tényleg él.
+
 ## 4.2-beta4 – (előzetes kiadás)
 Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
 - Beépített VPN: Browsec Androidon és asztalon (fiók nélkül), a Proton helyett. Kapcsolódási statisztikát
