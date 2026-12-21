@@ -18,6 +18,13 @@ Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen l
   tanúsítványát nem fogadja el, a figyelmeztetés alján egy kattintással mégis megnyitható. Működik a
   szigorú HTTPS-t (HSTS) kérő oldalaknál is, amelyeket eddig semmiképp sem lehetett megnyitni.
   Kivétel: a rögzített tanúsítványú oldalak (pl. Google, Mozilla) és a nem áthidalható hibák.
+- A webhely tanúsítványa saját, FlowBrowser stílusú ablakban, asztalin és Androidon is: a címsor lakat
+  ikonjára kattintva (asztalin a lapfül menüjéből, Androidon a főmenüből is). Egy pillantással látszik,
+  hogy biztonságos-e a kapcsolat, kinek szól a tanúsítvány, ki állította ki, meddig érvényes és milyen
+  ellenőrzésen ment át (DV / OV / EV). A Részletek alatt: alternatív nevek, kulcs, aláírás, sorozatszám,
+  ujjlenyomatok; asztalin a teljes tanúsítványlánc is. A tanúsítvány másolható (PEM), asztalin menthető,
+  Androidon megosztható. Asztalin a Firefox webhelypanelje (engedélyek, sütik) az „Engedélyek és sütik…”
+  gombbal érhető el.
 
 ## 4.0.139 (asztali) – 2026-12-18
 - Kitűzött oldalak: újraindítás után is megmaradnak a helyükön, és megvárják a munkamenet visszaállítását
