@@ -5,6 +5,21 @@ használ. A kiadások címkéje a buildszámot is mutatja (pl. `android-v4.0.161
 A 4.2-beta2 utáni kiadásoktól a buildszám is közös: ugyanarról a változatról készült asztali és androidos
 kiadás azonos számot kap.
 
+## 4.3-beta1 – (előzetes kiadás)
+Csak tesztelésre: a programok frissítésként nem ajánlják fel, közvetlen linkről tölthető le.
+- Beépített VPN: a Firefox saját VPN-je (Mozilla-fiókkal, havi 50 GB), asztalon és Androidon is. A Browsec a
+  Beállításokban kapcsolható be helyette; frissítés után magától kikapcsol, ezért a VPN-t egyszer újra be
+  kell kapcsolni.
+- Asztali: új elrendezés: bővebb főmenü a címsor bal szélén, „Új lap” és inkognitó gomb az oldalsó lapsáv
+  elején vagy végén, felgördítés gomb a címsorban.
+- Asztali: a beállítások teljes oldalon, kategóriákra bontva nyílnak meg.
+- Asztali: választható üveg téma (Beállítások › Megjelenés) kiemelőszínnel és átlátszósággal; az áttetszőség
+  újraindítás után látszik, Windowson Windows 11 kell hozzá.
+- Asztali: újra működik a mentett jelszavak módosítása és törlése (a mostani Firefoxban megszűnt a régi
+  hívás), a jelszókezelőben, a kitűzött oldalaknál és a jelszóválasztóban is.
+- Asztali: a jelszó szerkesztése közben a háttérben érkező változás nem írja felül a beírt adatokat.
+- Asztali: az indítás után hamar megnyitott inkognitó ablak nem záródik be magától.
+
 ## 4.2 – 2026-12-21
 Végleges kiadás, a 4.2-alpha1 … 4.2-beta6 előzetes kiadások minden újdonságával (részletek lent).
 - Asztali (Windows): megújult telepítő a FlowBrowser mostani kinézetében, választható asztali és inkognitó
